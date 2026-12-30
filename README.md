@@ -14,7 +14,7 @@ Endless Blue est un modpack de navigation pour Minecraft Java. Téléchargez le 
 
 1. Ouvrez le fichier téléchargé. Sur Mac, glissez Endless Blue dans **Applications**.
 2. Cliquez sur **Installer**, puis sur **Se connecter et jouer**.
-3. Saisissez chez Microsoft le code affiché par Endless Blue. Gardez ce code pour vous. Choisissez le compte qui possède Minecraft Java.
+3. Dans le navigateur, choisissez si nécessaire le compte Microsoft qui possède Minecraft Java. Endless Blue lance le jeu automatiquement.
 
 Les fois suivantes, cliquez sur **Jouer**. Si la connexion échoue, utilisez le [launcher Minecraft officiel](https://www.minecraft.net/fr-fr/download) avec le profil **Endless Blue**.
 
@@ -32,7 +32,7 @@ Endless Blue is a sailing modpack for Minecraft Java. Download the file for your
 
 1. Open the downloaded file. On Mac, drag Endless Blue to **Applications**.
 2. Click **Install**, then **Sign in and play**.
-3. Enter the code displayed by Endless Blue on Microsoft’s sign-in page. Keep the code private and select the account that owns Minecraft Java.
+3. If prompted in your browser, select the Microsoft account that owns Minecraft Java. Endless Blue starts the game automatically.
 
 Next time, click **Play**. If sign-in fails, use the [official Minecraft Launcher](https://www.minecraft.net/en-us/download) with the **Endless Blue** profile.
 
